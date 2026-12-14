@@ -9,9 +9,9 @@ A three-degree-of-freedom (3-DOF) X-Y-Z drilling machine with automatic pneumati
   <em>Automatic drilling cycle, 6× speed. Full video: <a href="media/Operating_Video_preview.mp4">compressed (10 MB)</a> · <a href="media/Operating_Video.mp4">original 720p (76 MB)</a></em>
 </p>
 
-| 📄 Thesis (English) | 📊 Slides | ⚙️ Operating flow | 🧩 PLC / HMI code | 📐 Computer-aided design (CAD) |
-|---|---|---|---|---|
-| [PDF](docs/Thesis_3DOF_Automated_Drilling_System_EN.pdf) · [DOCX](docs/Thesis_3DOF_Automated_Drilling_System_EN.docx) | [PDF](docs/Presentation_Slides_EN.pdf) | [Operating_Flow.md](docs/Operating_Flow.md) | [code/](code/) | [3D parts](cad/3d/stl/) · [wiring diagrams](cad/2d/pdf/) |
+| 📄 Thesis (English) | ⚙️ Operating flow | 🧩 PLC / HMI code | 📐 Computer-aided design (CAD) |
+|---|---|---|---|
+| [PDF](docs/Thesis_3DOF_Automated_Drilling_System_EN.pdf) · [DOCX](docs/Thesis_3DOF_Automated_Drilling_System_EN.docx) | [Operating_Flow.md](docs/Operating_Flow.md) | [code/](code/) | [3D parts](cad/3d/stl/) · [wiring diagrams](cad/2d/pdf/) |
 
 ---
 
@@ -80,7 +80,6 @@ Screen labels (Vietnamese → English): *Toạ độ X/Y/Z đặt* = set X/Y/Z (
 ├── README.md
 ├── docs/
 │   ├── Thesis_3DOF_Automated_Drilling_System_EN.docx / .pdf   # full thesis (English)
-│   ├── Presentation_Slides_EN.pdf                             # defence slides (English)
 │   ├── Operating_Flow.md                                      # PLC operating flow (Mermaid)
 │   └── images/                                                # README photos
 ├── media/
