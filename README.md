@@ -1,6 +1,6 @@
 # 3-DOF Automated Drilling System with Workpiece Clamping
 
-**Graduation project · Mechatronics Engineering · Thai Nguyen University of Technology (2025)**
+**Graduation project (Grade: 4.0/4.0)· Mechatronics Engineering · Thai Nguyen University of Technology (2025)**
 
 A three-degree-of-freedom (3-DOF) X-Y-Z drilling machine with automatic pneumatic workpiece clamping, controlled by a programmable logic controller (PLC). The operator enters hole coordinates and depth on a touch-screen human-machine interface (HMI). The machine then homes, clamps, positions, drills, retracts and releases the part without manual intervention.
 
